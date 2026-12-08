@@ -1,0 +1,26 @@
+{
+ "manifest_version": 3,
+ "name": "STET Marks Sidebar",
+ "version": "4.0",
+ "description": "Score sidebar and cleaner view for the open answer key.",
+ "permissions": [
+  "activeTab",
+  "scripting"
+ ],
+ "background": {
+  "service_worker": "bg.js"
+ },
+ "action": {
+  "default_title": "Show STET result",
+  "default_icon": {
+   "16": "icon16.png",
+   "48": "icon48.png",
+   "128": "icon128.png"
+  }
+ },
+ "icons": {
+  "16": "icon16.png",
+  "48": "icon48.png",
+  "128": "icon128.png"
+ }
+}
